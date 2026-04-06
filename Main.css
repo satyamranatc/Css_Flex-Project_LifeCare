@@ -1,0 +1,197 @@
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body
+{
+    color:black;
+    background:ghostwhite;
+    font-family:sans-serif;
+}
+
+
+nav
+{
+
+    background-color: white;
+    box-shadow: 0px 2px 5px gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+nav h2
+{
+    color: rgb(255, 0, 106);
+}
+
+nav ul
+{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 20px;
+}
+
+nav ul li a
+{
+    text-decoration: none;
+    color: black;
+}
+
+main
+{
+    height: 745px;
+    margin-top: 8px;
+
+    display: flex;
+}
+
+
+#First
+{
+    height: 100%;
+    width: 50%;
+    background-image: url("https://png.pngtree.com/png-clipart/20230927/original/pngtree-photo-men-doctor-physician-chest-smiling-png-image_13143575.png");
+    background-position: center;
+    background-size: cover;
+
+}
+
+
+#Second
+{
+    height: 100%;
+    width: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#Content
+{
+    text-align: center;
+    padding: 0 25px;
+}
+#Content h1
+{
+    font-size: 55px;
+    margin-bottom: 15px;
+    color: rgb(255, 0, 106);
+}
+
+#Content h2
+{
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: rgb(5, 5, 5);
+}
+
+#Content p
+{
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: rgb(101, 101, 101);
+}
+
+#Btn1
+{
+    padding: 8px 16px;
+    background-color: rgb(255, 0, 106);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+#Btn2
+{
+    padding: 8px 16px;
+    background-color: rgb(19, 19, 19);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+
+#ServiceSection
+{
+    margin-top: 40px;
+    padding: 10px;
+}
+
+
+#Intro
+{
+    text-align: center;
+    color: rgb(31, 30, 30);
+    font-size: 20px;
+}
+
+#Line
+{
+    width: 300px;
+    height: 4px;
+    background-color: rgb(255, 0, 106);
+    margin: auto;
+    margin-top: 16px;
+    margin-bottom:16px;
+
+}
+
+
+#SerivceCards
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+}
+
+
+.Card
+{
+    background-color: white;
+    height: 400px;
+    width: 350px;
+    overflow: hidden;
+    box-shadow: 1px 3px 3px gray;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.Card img
+{
+    height: 60%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.Card h3
+{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.Card p
+{
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.Card button
+{
+    margin-top: 10px;
+    margin-left: 10px;
+    background-color: rgb(255, 0, 106);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    color: white;
+}
